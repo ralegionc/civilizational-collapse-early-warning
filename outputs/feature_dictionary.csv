@@ -1,0 +1,26 @@
+feature,family,description,pct_missing
+cx_level,1 level,Complexity index C at time t,0.0
+cx_trend,1 level,Mean change in C per century over the trailing 300y,0.0
+cx_accel,1 level,Change in cx_trend vs the previous 300y window,8.7
+avg_return,2 marginal returns,Benefit index / investment index at t,0.0
+marg_return,2 marginal returns,delta-benefit / delta-investment over trailing 300y,0.0
+marg_return_delta,2 marginal returns,Change in marginal return vs the previous window - Tainter's declining-returns signal,8.7
+invest_growth,2 marginal returns,Change in the investment index over 300y,0.0
+benefit_growth,2 marginal returns,Change in the benefit index over 300y,0.0
+saturation,3 brittleness,Mean proximity of complexity subsystems to their historical ceiling,0.0
+slack,3 brittleness,Dispersion across complexity subsystems; low = over-optimised,0.0
+brittleness,3 brittleness,saturation x (1 - slack): everything maxed and nothing spare,0.0
+stagnation,4 adaptive capacity,High complexity with near-zero change over 300y,0.0
+novelty_300,4 adaptive capacity,Count of institutions newly adopted in the trailing 300y,0.0
+novelty_drought,4 adaptive capacity,1 if no new institution in 300y while above median complexity,0.0
+overextension,5 overextension,z(Terr) - z(Info) - z(Infra): territory outrunning administration,0.0
+terr_growth,5 overextension,Territorial expansion over the trailing 300y,0.0
+mil_burden,6 stress,log10 army size minus log10 population,0.0
+miltech_rel,6 stress,z(MilTech) - z(Pop): military investment relative to demographic base,0.0
+internal_conflict,6 stress,Trailing-window mean of internal war / uprising / revolt / rebellion,0.2
+elite_conflict,6 stress,Trailing-window mean of intra-elite conflict,0.2
+external_conflict,6 stress,Trailing-window mean of external and frontier war,0.2
+conflict_trend,6 stress,Change in internal conflict vs the previous window,3.2
+agri_trend,6 stress,Change in agricultural productivity over 300y,3.1
+polity_age,7 control,Years since the current polity began,0.0
+prop_coded,7 control,Seshat coding density for the observation,0.0

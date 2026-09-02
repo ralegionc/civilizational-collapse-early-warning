@@ -1,0 +1,9 @@
+outcome,model,n_features,n,events,base_rate,auc
+fragmentation / elite collapse,full (all features),25,274,93,0.3394,0.5094
+fragmentation / elite collapse,complexity level alone,1,274,93,0.3394,0.5893
+fragmentation / elite collapse,mechanism only,20,274,93,0.3394,0.5057
+fragmentation / elite collapse,"mechanism only, level-residualised",20,274,93,0.3394,0.4945
+severity >= 5,full (all features),25,274,56,0.2044,0.5709
+severity >= 5,complexity level alone,1,274,56,0.2044,0.7321
+severity >= 5,mechanism only,20,274,56,0.2044,0.5868
+severity >= 5,"mechanism only, level-residualised",20,274,56,0.2044,0.4117

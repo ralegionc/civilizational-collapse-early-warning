@@ -1,0 +1,166 @@
+{
+  "crisisdb_stats": {
+    "decline": {
+      "present": 56,
+      "inferred": 18,
+      "unknown": 42
+    },
+    "collapse": {
+      "present": 9,
+      "inferred": 2,
+      "unknown": 1
+    },
+    "epidemic": {
+      "present": 34,
+      "inferred": 4,
+      "unknown": 11
+    },
+    "downw.mob": {
+      "present": 69,
+      "inferred": 5,
+      "unknown": 12
+    },
+    "extermination": {
+      "present": 20,
+      "inferred": 4,
+      "unknown": 12
+    },
+    "uprising": {
+      "present": 76,
+      "inferred": 2,
+      "unknown": 9
+    },
+    "civil.war": {
+      "present": 85,
+      "inferred": 5,
+      "unknown": 8
+    },
+    "century.plus": {
+      "present": 13,
+      "inferred": 1,
+      "unknown": 3
+    },
+    "fragmentation": {
+      "present": 58,
+      "inferred": 2,
+      "unknown": 0
+    },
+    "capital": {
+      "present": 29,
+      "inferred": 5,
+      "unknown": 16
+    },
+    "conquest": {
+      "present": 68,
+      "inferred": 2,
+      "unknown": 5
+    },
+    "assassin": {
+      "present": 55,
+      "inferred": 1,
+      "unknown": 17
+    },
+    "depose": {
+      "present": 68,
+      "inferred": 7,
+      "unknown": 22
+    },
+    "cases_total": 169,
+    "cases_matched": 122,
+    "periods_parsed": 122,
+    "n_frag_or_elite": 77,
+    "n_severe": 46,
+    "ngas_covered": 29,
+    "region_centuries_in_coverage": 429
+  },
+  "results": {
+    "fragmentation / elite collapse": {
+      "rows": [
+        {
+          "outcome": "fragmentation / elite collapse",
+          "model": "full (all features)",
+          "n_features": 25,
+          "n": 274,
+          "events": 93,
+          "base_rate": 0.3394,
+          "auc": 0.5094
+        },
+        {
+          "outcome": "fragmentation / elite collapse",
+          "model": "complexity level alone",
+          "n_features": 1,
+          "n": 274,
+          "events": 93,
+          "base_rate": 0.3394,
+          "auc": 0.5893
+        },
+        {
+          "outcome": "fragmentation / elite collapse",
+          "model": "mechanism only",
+          "n_features": 20,
+          "n": 274,
+          "events": 93,
+          "base_rate": 0.3394,
+          "auc": 0.5057
+        },
+        {
+          "outcome": "fragmentation / elite collapse",
+          "model": "mechanism only, level-residualised",
+          "n_features": 20,
+          "n": 274,
+          "events": 93,
+          "base_rate": 0.3394,
+          "auc": 0.4945
+        }
+      ],
+      "permutation_p_residualised": 0.6333
+    },
+    "severity >= 5": {
+      "rows": [
+        {
+          "outcome": "severity >= 5",
+          "model": "full (all features)",
+          "n_features": 25,
+          "n": 274,
+          "events": 56,
+          "base_rate": 0.2044,
+          "auc": 0.5709
+        },
+        {
+          "outcome": "severity >= 5",
+          "model": "complexity level alone",
+          "n_features": 1,
+          "n": 274,
+          "events": 56,
+          "base_rate": 0.2044,
+          "auc": 0.7321
+        },
+        {
+          "outcome": "severity >= 5",
+          "model": "mechanism only",
+          "n_features": 20,
+          "n": 274,
+          "events": 56,
+          "base_rate": 0.2044,
+          "auc": 0.5868
+        },
+        {
+          "outcome": "severity >= 5",
+          "model": "mechanism only, level-residualised",
+          "n_features": 20,
+          "n": 274,
+          "events": 56,
+          "base_rate": 0.2044,
+          "auc": 0.4117
+        }
+      ],
+      "permutation_p_residualised": 1.0
+    }
+  },
+  "coverage_margin_years": 300,
+  "excluded_outcomes": [
+    "uprising",
+    "civil.war"
+  ],
+  "exclusion_reason": "the feature set contains lagged internal conflict; predicting these would largely measure autocorrelation"
+}

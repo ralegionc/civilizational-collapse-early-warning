@@ -1,0 +1,10 @@
+null,metric,draws,null_mean,null_p95,null_max,observed,p_value,observed_exceeds_null_p95
+bootstrap,auc_level_only,25,0.5175,0.6046,0.6274,0.8549,0.0,True
+bootstrap,auc_full,25,0.5394,0.6292,0.6752,0.8132,0.0,True
+bootstrap,top_decile_event_rate_pct,25,4.71,7.72,7.89,20.9,0.0,True
+iid,auc_level_only,25,0.6709,0.7287,0.7348,0.8549,0.0,True
+iid,auc_full,25,0.6547,0.7194,0.7257,0.8132,0.0,True
+iid,top_decile_event_rate_pct,25,8.86,11.11,16.24,20.9,0.0,True
+level_cond,auc_level_only,55,0.7805,0.8312,0.8493,0.8549,0.0,True
+level_cond,auc_full,55,0.742,0.8058,0.8316,0.8132,0.0182,True
+level_cond,top_decile_event_rate_pct,55,12.57,16.52,18.26,20.9,0.0,True

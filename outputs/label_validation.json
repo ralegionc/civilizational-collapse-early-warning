@@ -1,0 +1,16 @@
+{
+  "n_endogenous_onsets": 50,
+  "n_expert_collapse_cases_matched": 47,
+  "recall_of_expert_cases": 0.617,
+  "corroboration_rate_all_onsets": 0.68,
+  "corroboration_rate_in_crisisdb_ngas": 0.694,
+  "n_onsets_in_ngas_crisisdb_never_covers": 1,
+  "theta_quantile": 0.07,
+  "theta_units": 0.2528,
+  "theta_in_sd": 0.1708,
+  "complexity_sd": 1.48,
+  "persist_before_years": 200,
+  "persist_after_years": 100,
+  "horizon_years": 200,
+  "match_tolerance_years": 150
+}

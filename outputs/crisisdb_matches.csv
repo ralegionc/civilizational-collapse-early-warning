@@ -1,0 +1,170 @@
+Crisis.Case,Polity.Name,date_from,date_to,expert_collapse,expert_decline,matched_PolID,matched_PolName,matched_NGA,match_score,matched
+Decline of Greco-Bactrian Kingdom,Greco-Bactrian Kingdom,-248,-130,0.0,,AfGrBct,Greco-Bactrian Kingdom,Sogdiana,2.0,True
+Disintegration of Kushan Empire,Kushan,30,250,1.0,,AfKushn,Kushan Empire,Sogdiana,2.0,True
+Civil War and collapse,Artaxarid Armenia,-188,6,0.0,,,,,0.0,False
+"World Wars, First Austrian Republic",Austro-Hungarian Monarchy,1918,1938,1.0,1.0,,,,0.0,False
+"Seventeenth Century Crisis, Thirty Years' War",Habsburg Empire II,1453,1740,0.0,1.0,TrOttm3,Ottoman Empire II,Konya Plain,0.667,True
+Habsburg Empire Revolution,Habsburg Empire III,1649,1866,0.0,,TrOttm4,Ottoman Empire III,Konya Plain,0.667,True
+Reforms of Marie Theresa,Modern Austria,1649,1866,0.0,0.0,,,,0.0,False
+Collapse of Tiwanaku Empire,Tiwanaku Empire,800,1149,1.0,,,,,0.0,False
+Yellow Turban and Five Pecks of Rice rebellions,Eastern Han,25,219,0.0,1.0,CnEHan*,Eastern Han,Middle Yellow River Valley,2.0,True
+Fragmentation of Eastern Zhou (Warring States),Eastern Zhou,-475,-256,1.0,,CnWZhou,Western Zhou,Middle Yellow River Valley,0.333,False
+Hmong uprisings against Qing state,Late Qing period Southern China Hills,1701,1895,0.0,1.0,CnQingE,Early Qing,Middle Yellow River Valley,0.5,True
+Civil War,"State of Jin, S-A Period",-780,-404,1.0,,CnJinSA,Jin State - Spring and Autumn Period,Middle Yellow River Valley,0.4,False
+Decline of Shang - foundation of Zhou Dynasty,Shang,-1250,-1045,0.0,0.0,CnShang,Late Shang,Middle Yellow River Valley,2.0,True
+Unrest & flooding,Later Jin,1127,1234,0.0,,CnLrJin,Later Jin,Middle Yellow River Valley,2.0,True
+Fall of the Ming Dynasty,Ming Dynasty,1368,1643,0.0,1.0,CnMing*,Ming Dynasty,Middle Yellow River Valley,2.0,True
+Government conflict and Wang An-shi reforms,Northern Song,960,1126,0.0,,CnNSong,Northern Song,Middle Yellow River Valley,2.0,True
+Rebellions and Civil War,Northern Wei,386,557,1.0,,CnNWei*,Northern Wei,Middle Yellow River Valley,2.0,True
+Civil unrest and the collapse of the Empire,Qin Empire,-338,-207,0.0,0.0,,,,0.0,False
+Chinese Revolution,Qing Dynasty,1796,1912,0.0,1.0,CnQingL,Late Qing,Middle Yellow River Valley,2.0,True
+Taiping Rebellion,Late Qing,1796,1912,0.0,1.0,CnQingL,Late Qing,Middle Yellow River Valley,2.0,True
+Fall of the Song Dynasty,Song Dynasty,1127,1279,1.0,0.0,CnNSong,Northern Song,Middle Yellow River Valley,0.5,True
+Rebellions and Revolts,Sui Dynasty,581,618,0.0,,CnSui**,Sui Dynasty,Middle Yellow River Valley,2.0,True
+An Lushan Rebellion,Tang Dynasty,617,762,0.0,1.0,CnTangE,Early Tang Dynasty,Middle Yellow River Valley,2.0,True
+Fall of the Tang Dynasty,Tang Dynasty,763,907,1.0,0.0,CnTangE,Early Tang Dynasty,Middle Yellow River Valley,1.0,True
+Decine after losses against Qi,"State of Wei, W-S Period",-488,-223,0.0,,CnWeiWS,Wei State - Warring States Period,Middle Yellow River Valley,0.4,False
+Rebellions and Wang Mang usurpation,Western Han Empire,-202,9,0.0,0.0,CnWHan*,Western Han,Middle Yellow River Valley,2.0,True
+"Series of Uprising, Revolts and Invasions",Western Han Empire,-202,9,0.0,,CnWHan*,Western Han,Middle Yellow River Valley,2.0,True
+Revolts of the Imperial Princes,Western Jin Dynasty,265,317,0.0,0.0,CnErJin,Western Jin,Middle Yellow River Valley,2.0,True
+Military and Popular Uprisings,Western Zhou,-1122,-795,0.0,0.0,CnWZhou,Western Zhou,Middle Yellow River Valley,2.0,True
+Fall of the Yuan Dynasty,Yuan Dynasty,1271,1367,0.0,0.0,CnYuan*,Yuan Dynasty,Middle Yellow River Valley,2.0,True
+Hussite Wars,Late Medieval Bohemian Kingdom,1310,1437,0.0,1.0,ItPapHM,Papal States - High Medieval Period,Latium,0.2,False
+"Civil wars, dynastic conflict",Holy Roman Empire,962,1266,0.0,0.0,ItRomRg,Roman Kingdom,Latium,0.5,True
+Uprising and Rebellion against the Spaniards,Colonial Lowland Andes Period,1534,1830,0.0,0.0,EcJivaE,Jivaro - Colonial,Lowland Andes,0.5,True
+Decline and fall of Ayyubid dynasty,Ayyubid Sultanate,1171,1259,1.0,1.0,EgAyyub,Ayyubid Sultanate,Upper Egypt,2.0,True
+Fall of Kushite Kingdom,Kushites,-760,-656,1.0,,,,,0.0,False
+Mongol invasions and rebellions in Mamluk Egypt,Mamluk Sultanate,1250,1348,1.0,,EgMamBh,Egypt - Mamluk Sultanate I,Upper Egypt,1.0,True
+Plague to Assassination of Sultan Faraj i,Mamluk Sultanate,1348,1411,0.0,1.0,EgMamCP,Egypt - Mamluk Sultanate II,Upper Egypt,1.0,True
+Fall of the Burji dynasty,Mamluk Sultanate,1412,1517,0.0,0.0,EgMamBu,Egypt - Mamluk Sultanate III,Upper Egypt,1.0,True
+Collapse of Middle Kingdom state,Middle Kingdom Egypt,-2016,-1721,1.0,,EgMidKg,Egypt - Middle Kingdom,Upper Egypt,2.0,True
+Collapse of New Kingdom state,New Kingdom Egypt,-1293,-1071,1.0,,EgNKRam,Egypt - New Kingdom Ramesside Period,Upper Egypt,1.333,True
+Collapse of Old Kingdom state,Old Kingdom Egypt,-2350,-2151,1.0,,EgOldK2,Egypt - Late Old Kingdom,Upper Egypt,2.0,True
+Roman conquest of Egypt,Ptolemaic Egypt,-217,-32,0.0,0.0,EgPtol2,Ptolemaic Kingdom II,Upper Egypt,0.667,True
+Fall of Twenty-sixth Dynasty,Saites,-655,-526,0.0,0.0,,,,0.0,False
+Eighty Years' War and plague in Habsburg Spain,Habsburg Spanish Empire,1521,1808,0.0,1.0,EsHabsb,Spanish Empire,Cuzco,1.0,True
+Mexican War of Independence,Spanish Empire II,1716,1814,0.0,,EsHabsb,Spanish Empire,Cuzco,0.5,True
+European Proxy Conflicts,Truuk peoples,1886,1948,0.0,0.0,,,,0.0,False
+French Revolution,French Kingdom - Late Bourbon,1660,1788,0.0,1.0,FrBurbL,French Kingdom - Late Bourbon,Paris Basin,2.0,True
+Carolingian Civil War,Carolingian Empire,840,986,1.0,0.0,FrCarlL,Carolingian Empire II,Paris Basin,1.0,True
+Fragmentation of Carlingian Rule,Carolingian Empire,840,986,1.0,0.0,FrCarlL,Carolingian Empire II,Paris Basin,1.0,True
+"Franco-Prussian War, collapse of Second French Empire, foundation of Third Republic",Napoleonic France,1804,1870,0.0,0.0,,,,0.0,False
+Division of Merovingian kingdom (after Clovis I),Middle Merovingian,543,687,1.0,0.0,FrMervM,Middle Merovingian,Paris Basin,2.0,True
+Hundred Years' War,Valois France,1328,1449,1.0,,FrValoE,French Kingdom - Early Valois,Paris Basin,0.667,True
+French Wars of Religion,Valois-Bourbon France,1450,1588,0.0,1.0,FrValoL,French Kingdom - Late Valois,Paris Basin,0.5,True
+Norman Invasion and Conquest,Anglo-Saxon England,410,1066,0.0,0.0,,,,0.0,False
+English Civil War,Early Modern England,1642,1836,0.0,,,,,0.0,False
+Wars of the Roses,Plantagenet England,1144,1485,0.0,,,,,0.0,False
+Chartist Movement,Victorian United Kingdom,1837,1901,0.0,0.0,,,,0.0,False
+Separatist Rebellion,Pre-Ashanti Period Ghana,1501,1701,0.0,0.0,GhAshnE,Akan - Pre-Ashanti,Ghanaian Coast,1.0,True
+Series of Wars against the British (Anglo-Ashanti Wars),Ashanti Period Ghana,1702,1895,0.0,,GhAshnL,Ashanti Empire,Ghanaian Coast,1.0,True
+Elite Infighting & Polity Wars,Classical Greece - Crete,-500,-322,0.0,0.0,GrCrCls,Classical Crete,Crete,1.333,True
+Mithridatic Wars,Hellenistic Aegean - Crete,-323,-69,0.0,0.0,GrCrHel,Hellenistic  Crete,Crete,1.333,True
+Internal Power Struggles and end of the Hun Empire,Huns,376,469,0.0,,,,,0.0,False
+"Colonial occupation of Sarawak by the Brooke family (""White Rajahs"")",Brooke Raj and Colonial Period,1842,1987,0.0,0.0,IdBrokL,Iban - Brooke Raj and Colonial,Kapuasi Basin,1.5,True
+Hindu-Buddhist Struggles,Medang Kingdom,732,1019,0.0,0.0,IdMedng,Medang Kingdom,Central Java,2.0,True
+Unrest and Collapse of Medang,Medang Kingdom,732,1019,1.0,0.0,IdMedng,Medang Kingdom,Central Java,2.0,True
+Hasmonean Civil Wars,Hasmonean Dynasty Judea,-103,-62,0.0,,,,,0.0,False
+Civil War in Israel and Judah,Kingdom of Israel,-1030,-722,0.0,0.0,,,,0.0,False
+"Fragmentation of Delhi Sultanate in fifteenth century, conquest by Mughal emperors in 1522.",Delhi Sultanate,1206,1526,1.0,0.0,InDelh*,Delhi Sultanate,Kachi Plain,2.0,True
+Colonial supression and control of the A'chik,British colonial period and early independent India Garo Hills,1868,1956,0.0,,InGaroL,Late Garo,Garo Hills,0.333,False
+Fall of Mauryan Empire,Mauryan Empire,-303,-194,1.0,,InMaury,Mauryan Empire,Middle Ganga,2.0,True
+Fragmentation of the Mughal Empire,Mughal Empire,1526,1740,1.0,,InMugl*,Mughal Empire,Kachi Plain,2.0,True
+Fall of the Satavahana Empire,Satavahana Empire,-100,203,1.0,0.0,InSataL,Satavahana Empire,Deccan,2.0,True
+Eleventh-century crisis in Abbasid Caliphate,Abbasid Caliphate II,1191,1207,0.0,0.0,IqAbbs2,Abbasid Caliphate II,Southern Mesopotamia,2.0,True
+Collapse of Akkadian Empire,Akkadian Empire,-2350,-2113,0.0,1.0,IqAkkad,Akkadian Empire,Southern Mesopotamia,2.0,True
+Fall of the Neo-Assyrian Empire,Neo-Assyrian Empire,-911,-627,1.0,,IqNAssr,Neo-Assyrian Empire,Southern Mesopotamia,2.0,True
+Fall of the Parthian Empire,Parthian Empire,41,219,0.0,,IrPart2,Parthian Empire II,Southern Mesopotamia,1.0,True
+"Fall of the Achaemenid Empire, Wars of the Diadochi",Achaemenid Empire,-546,-334,1.0,,IrAchae,Achaemenid Empire,Susiana,2.0,True
+Decline of Buyid Dynasty,Buyids,947,1055,1.0,,,,,0.0,False
+Fall of the Ilkhanate,Ilkhanate,1263,1335,1.0,1.0,,,,0.0,False
+Persian Constitutional Revolution,Qajar Dynasty,1794,1925,0.0,0.0,IrQajar,Qajar,Susiana,2.0,True
+Sixteenth-century crisis in the Safavid Empire,Safavid Empire,1505,1722,1.0,,IrSafvd,Safavid Empire,Susiana,2.0,True
+Civil War and downfall of Saffarids,Iran Saffarid Empire,861,1003,0.0,,,,,0.0,False
+Muslim conquest of the Sasanian Empire,Sassanid Empire,499,642,1.0,1.0,IrSasn1,Sassanid Empire I,Susiana,0.5,True
+Seleucid Dynastic Wars,Seleucid Kingdom,-312,-144,1.0,,IrSeleu,Seleucid Empire,Susiana,2.0,True
+Decline of Seljuq Empire,Seljuk Empire,1056,1190,1.0,,IrSeljq,Seljuk Empire,Susiana,2.0,True
+Conversion to Christianity,Icelandic Commonwealth,930,1261,0.0,0.0,IsCommw,Icelandic Commonwealth,Iceland,2.0,True
+Norweigan Conquest of Iceland and the end of the Commonwealth,Icelandic Commonwealth-Norwegian Kingdom,930,1380,0.0,0.0,IsCommw,Icelandic Commonwealth,Iceland,1.333,True
+Civil War,Lombards,568,774,0.0,,,,,0.0,False
+Foundation of the Roman Republic,Roman Kingdom,-716,-510,0.0,1.0,ItRomRg,Roman Kingdom,Latium,2.0,True
+Third Century Crisis,Roman Principate,-31,283,0.0,1.0,ItRomPr,Roman Empire - Principate,Latium,2.0,True
+Crisis of the Orders,Early Republican Rome,-509,-265,0.0,0.0,ItPapEM,Rome - Republic of St Peter II,Latium,0.2,False
+Rome's transition from republic to empire,Roman Republic-Principate,-133,-29,0.0,,ItRomPr,Roman Empire - Principate,Latium,2.0,True
+Collapse of Western Empire,Western Roman Empire,395,457,1.0,0.0,ItRomWe,Western Roman Empire - Late Antiquity,Latium,1.333,True
+Transition to Sengoku period,Ashikaga Shogunate,1336,1466,1.0,,JpAshik,Ashikaga Shogunate,Kansai,2.0,True
+Reform Period,Asuka,538,710,0.0,0.0,JpAsuka,Kansai - Asuka Period,Kansai,1.0,True
+Foundation of Tokugawa Shogunate,Unification Period Japan,1568,1602,0.0,,JpAzMom,"Japan - Azuchi, Momoyama",Kansai,0.5,True
+Rebellion and Civil War,Heian,794,1184,0.0,0.0,JpHeian,Kansai - Heian Period,Kansai,1.0,True
+JÅkyÅ« Civil War,Kamakura Shogunate,1185,1333,0.0,0.0,JpKamak,Kamakura Shogunate,Kansai,2.0,True
+"GenkÅ Civil War, fall of Kamakura",Kamakura Shogunate,1185,1333,0.0,0.0,JpKamak,Kamakura Shogunate,Kansai,2.0,True
+Meiji Restoration,Tokugawa Japan,1603,1868,0.0,1.0,JpTokgw,Tokugawa Shogunate,Kansai,0.667,True
+Civil War of Wa,Yayoi,-300,249,0.0,,JpYayoi,Kansai - Yayoi Period,Kansai,1.0,True
+Collapse of Angkor,Angkor Empire,1220,1431,1.0,1.0,KhAngkL,Late Angkor,Cambodian Basin,2.0,True
+Chenla Dynastic Conflict,Chenla,640,801,1.0,0.0,KhChenl,Chenla,Cambodian Basin,2.0,True
+Death of Esen Taishi and internal unrest,Oirats,1368,1630,0.0,,,,,0.0,False
+Phoenecian Cities Conflicts,Phoenician Empire,-1180,-1031,0.0,,,,,0.0,False
+Late Bronze Age Collapse,Phoenician Empire,-1293,-1031,0.0,0.0,,,,0.0,False
+"Elite Internal Struggles, decline of Mali's power, rise of Songhai",Mali Empire,1235,1410,0.0,0.0,MlMali*,Mali Empire,Niger Inland Delta,2.0,True
+Palace Intrigue,Mali Empire,1235,1410,0.0,0.0,MlMali*,Mali Empire,Niger Inland Delta,2.0,True
+Succession Crisis,Songhai Empire,1494,1591,0.0,0.0,MlSong2,Songhai Empire - Askiya Dynasty,Niger Inland Delta,1.0,True
+Natural Disasters,Khitan,907,1125,0.0,1.0,MnKhitn,Khitan 2,Orkhon Valley,1.0,True
+Crisis in Mongolian Confederacy,Mongolian Confederacy,1126,1205,0.0,,UsIroqE,Haudenosaunee Confederacy - Early,Finger Lakes,0.333,False
+Overthrow of Rouran Khaganate by Turkic peoples,Rouran Khaganate,300,555,0.0,0.0,MnRourn,Rouran Khaganate,Orkhon Valley,2.0,True
+Division of Turkic Khaganate into western and eastern halves,Turkic Khaganate,583,630,1.0,1.0,KgWTurk,Western Turk Khaganate,Sogdiana,0.5,True
+Decline of Uighur Khaganate,Uighur Khaganate,745,840,0.0,1.0,MnUigur,Uigur Khaganate,Orkhon Valley,0.667,True
+Decline of Xianbei Confederation,Xianbei,100,250,1.0,,MnXianb,Xianbei Confederation,Orkhon Valley,1.0,True
+Succession Crisis,Alaouite Dynasty I,1631,1727,0.0,0.0,ItPapM1,Papal States - Medieval Period I,Latium,0.4,False
+Decline of Wagadu,Late Wagadu,1078,1203,0.0,0.0,,,,0.0,False
+Spanish conquest of the Aztec Empire,Aztec Empire,1427,1519,0.0,1.0,MxAztec,Aztec Empire,Basin of Mexico,2.0,True
+Crisis at Teotihuacan,Classic Basin of Mexico (Teotihuacan),100,649,0.0,1.0,MxClass,Classic Basin of Mexico,Basin of Mexico,1.333,True
+Classic Maya collapse,Classic Maya,550,900,1.0,1.0,,,,0.0,False
+Mexican Revolution,United Mexican States,1810,1920,0.0,,ItPapRn,Papal States - Renaissance Period,Latium,0.2,False
+Fragmentation of Monte AlbÃ¡n state,Monte Alban Phase V Early Postclassic,900,1099,1.0,0.0,MxAlb5*,Monte Alban V,Valley of Oaxaca,1.5,True
+Increased violent conflict and social differentiation during Rosario phase,Rosario Phase Oaxaca,-700,-501,0.0,,MxRosar,Oaxaca - Rosario,Valley of Oaxaca,2.0,True
+Decline of Tollan,Toltecs,900,1199,1.0,0.0,MxToltc,Toltecs,Basin of Mexico,2.0,True
+Unions and Disunities,Kingdom of Norway,1262,1380,0.0,0.0,NorKing,Kingdom of Norway,Iceland,2.0,True
+Inca decline and civil war,Inca Empire,1400,1531,1.0,1.0,PeInca*,Inca Empire,Cuzco,2.0,True
+Inca succession crisis',Inca Empire,1400,1531,0.0,0.0,PeInca*,Inca Empire,Cuzco,2.0,True
+Wari Crisis in the Seventh Century,Wari,650,999,1.0,1.0,PeWari*,Wari Empire,Cuzco,2.0,True
+End of Wari Settlements,Wari,650,999,1.0,1.0,PeWari*,Wari Empire,Cuzco,2.0,True
+Colonial occupation of Orokaiva lands,Early Colonial Period Oro,1884,1942,1.0,,PgOrokL,Orokaiva - Colonial,Oro PNG,0.667,True
+Great Troubles,Golden Horde,1240,1440,1.0,0.0,,,,0.0,False
+Civil war,"Grand Principality of Moscow, Mongolian period",1240,1479,0.0,0.0,,,,0.0,False
+Time of Troubles,"Grand Principality of Moscow, Rurikid Dynasty",1480,1613,0.0,1.0,,,,0.0,False
+Russian Revolution,"Russian Empire, Romanov Dynasty",1776,1917,1.0,1.0,,,,0.0,False
+Reforms of Tsar Alexander II,"Russian Empire, Romanov Dynasty",1776,1917,0.0,0.0,,,,0.0,False
+Smallpox Epidemic,"Sakha peoples, Russian period",1643,1900,0.0,1.0,RuYakuL,Sakha - Late,Lena River Valley,0.667,True
+Third Fitna and fall of Umayyad Caliphate,Umayyad Caliphate,661,749,0.0,,SyCalUm,Umayyad Caliphate,Southern Mesopotamia,2.0,True
+Fall of Ayutthaya,Ayutthaya,1594,1767,1.0,,ThAyuth,Ayutthaya,Cambodian Basin,2.0,True
+Coup,Rattanakosin,1782,1873,0.0,0.0,ThRattn,Rattanakosin,Cambodian Basin,2.0,True
+Tekish dies,Khwarezmid Empire,1157,1231,0.0,,,,,0.0,False
+Fatimid Civil War,Fatimid Caliphate,970,1170,0.0,,TnFatim,Fatimid Caliphate,Upper Egypt,2.0,True
+Rise of Macedonioan Emperors,Middle Byzantine Empire,632,866,0.0,0.0,TrByzM1,Byzantine Empire I,Konya Plain,1.0,True
+Eleventh-century crisis in Byzantine Empire,Middle Byzantine Empire II,867,1072,0.0,0.0,TrByzM2,Byzantine Empire II,Konya Plain,2.0,True
+Great Schism,Late Byzantine Empire,867,1072,0.0,0.0,TrByzM2,Byzantine Empire II,Konya Plain,1.0,True
+Sixth Century Crisis & Justinian Plague,Eastern Roman Empire,395,607,1.0,1.0,TrERom*,East Roman Empire,Konya Plain,0.667,True
+"Bronze Age Collapse, Hatti",Hatti New Kingdom,-1344,-1181,0.0,0.0,TrHatNK,Hatti - New Kingdom,Konya Plain,2.0,True
+Fall of Old Kingdom of Hatti,Old Kingdom of Hatti,-1650,-1501,0.0,,TrHatOK,Hatti - Old Kingdom,Konya Plain,2.0,True
+Decline of Neo-Hittites,Neo-Hittites,-1180,-901,1.0,0.0,TrNHitt,Neo-Hittite Kingdoms,Konya Plain,0.5,True
+Seventeenth Century Crisis,Ottoman Empire II,1517,1682,0.0,1.0,TrOttm3,Ottoman Empire II,Konya Plain,2.0,True
+First Jelali rebellion,Ottoman Empire II,1421,1516,0.0,,TrOttm3,Ottoman Empire II,Konya Plain,1.0,True
+First World War and fall of the Ottoman Empire,Ottoman Empire IV,1839,1922,1.0,1.0,ItVenR4,Republic of Venice IV,Crete,0.333,False
+Civil Wars of Tetrarchy,Roman Dominate,284,394,0.0,,TrRomDm,Roman Empire - Dominate,Konya Plain,2.0,True
+Disintegration of the Kievan Rus,Kievan Rus,880,1240,1.0,,,,,0.0,False
+Downfall of the Scythians,Skythians,-427,-225,1.0,,,,,0.0,False
+American Civil War,Antebellum US,1776,1865,1.0,0.0,,,,0.0,False
+Abandoment of Cahokia Mounds,Cahokia Moorehead,1200,1274,1.0,1.0,USCahoL,Cahokia - Moorehead,Cahokia,2.0,True
+"Site abandonment, internal conflict, increasing inequality","Chaco Canyon, Late Bonito phase",1101,1140,0.0,,,,,0.0,False
+Beaver Wars,Pre-Colonial Period Finger Lakes,1566,1713,1.0,1.0,PgOrokE,Orokaiva - Pre-Colonial,Oro PNG,0.4,False
+Iroquois Civil War,Early Colonial Period Iroquois,1714,1848,1.0,1.0,EcJivaE,Jivaro - Colonial,Lowland Andes,0.667,True
+Dynastic Crisis,Big Island Hawaii,1200,1649,0.0,0.0,Hawaii2,Hawaii II,Big Island Hawaii,0.5,True
+Overthrow of Kingdom of Hawai'i,Kingdom of Hawaii - Post-Kamehameha Period,1855,1898,0.0,0.0,USKameh,Kingdom of Hawaii - Kamehameha Period,Big Island Hawaii,0.667,True
+Civil War,Kingdom of Hawaii - Kamehameha Period,1778,1819,1.0,0.0,USKameh,Kingdom of Hawaii - Kamehameha Period,Big Island Hawaii,2.0,True
+Contact Period,Kingdom of Hawaii - Kamehameha Period,1778,1819,0.0,1.0,USKameh,Kingdom of Hawaii - Kamehameha Period,Big Island Hawaii,2.0,True
+Hohokam collapse,Hohokam culture,300,1500,1.0,,IdCJBun,Java - Buni Culture,Central Java,0.5,True
+"French-British colonization, attacks by Haudenosaunee, internal conflict",Late Illinois Confederation,1717,1778,1.0,1.0,USIllin,Early Illinois Confederation,Cahokia,1.0,True
+Progressive Era,Us Reconstruction-Progressive,1866,1933,0.0,0.0,,,,0.0,False
+Fragmentation of Chagatai Khanate,Chagatai Khanate,1263,1487,1.0,0.0,IrIlkhn,Il-khanate,Susiana,0.667,True
+Disintegration of Timurid Empire,Timurid Empire,1370,1526,1.0,,UzTimur,Timurid Empire,Sogdiana,2.0,True
+Fragmentation of Qasimid state,Qasimid Dynasty Yemen,1637,1805,1.0,0.0,YeQasmi,Yemen - Qasimid Dynasty,Yemeni Coastal Plain,2.0,True

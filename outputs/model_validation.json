@@ -1,0 +1,237 @@
+{
+  "horizon_years": 200,
+  "n_observations": 1153,
+  "n_events": 44,
+  "n_regions": 27,
+  "leave_one_region_out": {
+    "n": 1153,
+    "n_events": 44,
+    "base_rate": 0.0382,
+    "auc": 0.8132,
+    "ap": 0.2234,
+    "lift_over_base": 5.855,
+    "brier": 0.1361
+  },
+  "time_blocked": [
+    {
+      "cutoff": -500,
+      "n_train": 841,
+      "n": 312,
+      "n_events": 27,
+      "base_rate": 0.0865,
+      "auc": 0.8018,
+      "ap": 0.3589,
+      "lift_over_base": 4.147,
+      "brier": 0.473
+    },
+    {
+      "cutoff": 0,
+      "n_train": 911,
+      "n": 242,
+      "n_events": 24,
+      "base_rate": 0.0992,
+      "auc": 0.7242,
+      "ap": 0.2968,
+      "lift_over_base": 2.993,
+      "brier": 0.4397
+    },
+    {
+      "cutoff": 500,
+      "n_train": 976,
+      "n": 177,
+      "n_events": 20,
+      "base_rate": 0.113,
+      "auc": 0.6567,
+      "ap": 0.3323,
+      "lift_over_base": 2.941,
+      "brier": 0.42
+    },
+    {
+      "cutoff": 1000,
+      "n_train": 1049,
+      "n": 104,
+      "n_events": 15,
+      "base_rate": 0.1442,
+      "auc": 0.6899,
+      "ap": 0.4583,
+      "lift_over_base": 3.178,
+      "brier": 0.3829
+    },
+    {
+      "cutoff": 1500,
+      "skipped": "too few events either side"
+    }
+  ],
+  "permutation_null": {
+    "n_draws": 200,
+    "mean_auc": 0.5198,
+    "p95_auc": 0.6205,
+    "max_auc": 0.6643,
+    "note": "preprocessing shared across folds (y-independent) for tractability"
+  },
+  "baselines": {
+    "base_rate_constant": {
+      "n": 1153,
+      "n_events": 44,
+      "base_rate": 0.0382,
+      "auc": 0.5,
+      "ap": 0.0382,
+      "lift_over_base": 1.0,
+      "brier": 0.0367
+    },
+    "single__cx_level": {
+      "n": 1153,
+      "n_events": 44,
+      "base_rate": 0.0382,
+      "auc": 0.8644,
+      "ap": 0.2177,
+      "lift_over_base": 5.705,
+      "brier": 0.9618
+    },
+    "single__internal_conflict": {
+      "n": 1153,
+      "n_events": 44,
+      "base_rate": 0.0382,
+      "auc": 0.5955,
+      "ap": 0.0666,
+      "lift_over_base": 1.746,
+      "brier": 0.0659
+    },
+    "single__brittleness": {
+      "n": 1153,
+      "n_events": 44,
+      "base_rate": 0.0382,
+      "auc": 0.7695,
+      "ap": 0.2261,
+      "lift_over_base": 5.924,
+      "brier": 0.0546
+    },
+    "single__marg_return_delta": {
+      "n": 1153,
+      "n_events": 44,
+      "base_rate": 0.0382,
+      "auc": 0.6088,
+      "ap": 0.0597,
+      "lift_over_base": 1.563,
+      "brier": 0.1897
+    }
+  },
+  "nested_comparison": [
+    {
+      "model": "level + 3 brittleness",
+      "n_features": 4,
+      "auc": 0.8594,
+      "ap": 0.2518
+    },
+    {
+      "model": "family: 1 level",
+      "n_features": 3,
+      "auc": 0.8583,
+      "ap": 0.2361
+    },
+    {
+      "model": "complexity level alone",
+      "n_features": 1,
+      "auc": 0.8549,
+      "ap": 0.2119
+    },
+    {
+      "model": "level + 5 overextension",
+      "n_features": 3,
+      "auc": 0.8521,
+      "ap": 0.2208
+    },
+    {
+      "model": "level + 7 control",
+      "n_features": 3,
+      "auc": 0.8502,
+      "ap": 0.201
+    },
+    {
+      "model": "level + controls",
+      "n_features": 3,
+      "auc": 0.8502,
+      "ap": 0.201
+    },
+    {
+      "model": "level + 2 marginal returns",
+      "n_features": 6,
+      "auc": 0.8477,
+      "ap": 0.1985
+    },
+    {
+      "model": "level + 4 adaptive capacity",
+      "n_features": 4,
+      "auc": 0.8474,
+      "ap": 0.2494
+    },
+    {
+      "model": "family: 3 brittleness",
+      "n_features": 3,
+      "auc": 0.8375,
+      "ap": 0.233
+    },
+    {
+      "model": "level + 6 stress",
+      "n_features": 8,
+      "auc": 0.8146,
+      "ap": 0.2117
+    },
+    {
+      "model": "everything except level",
+      "n_features": 24,
+      "auc": 0.8144,
+      "ap": 0.2232
+    },
+    {
+      "model": "full (all 25)",
+      "n_features": 25,
+      "auc": 0.8132,
+      "ap": 0.2234
+    },
+    {
+      "model": "family: 7 control",
+      "n_features": 2,
+      "auc": 0.801,
+      "ap": 0.1139
+    },
+    {
+      "model": "family: 2 marginal returns",
+      "n_features": 5,
+      "auc": 0.7946,
+      "ap": 0.1089
+    },
+    {
+      "model": "family: 4 adaptive capacity",
+      "n_features": 3,
+      "auc": 0.7423,
+      "ap": 0.1206
+    },
+    {
+      "model": "family: 6 stress",
+      "n_features": 7,
+      "auc": 0.6559,
+      "ap": 0.0762
+    },
+    {
+      "model": "family: 5 overextension",
+      "n_features": 2,
+      "auc": 0.6362,
+      "ap": 0.0721
+    },
+    {
+      "model": "full \u2014 high-complexity half only",
+      "n_features": 25,
+      "auc": 0.6928,
+      "ap": 0.2173
+    },
+    {
+      "model": "level alone \u2014 high-complexity half only",
+      "n_features": 1,
+      "auc": 0.7367,
+      "ap": 0.214
+    }
+  ],
+  "beats_permutation_p95": true,
+  "beats_best_single_feature": false
+}

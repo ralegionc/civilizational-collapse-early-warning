@@ -1,0 +1,96 @@
+{
+  "n_states_scored": 160,
+  "n_in_headline": 149,
+  "min_coverage_threshold": 0.55,
+  "min_population": 1000000,
+  "periods": {
+    "p0": [
+      2000,
+      2007
+    ],
+    "p1": [
+      2010,
+      2016
+    ],
+    "p2": [
+      2017,
+      2025
+    ]
+  },
+  "vdem_available": false,
+  "spearman_fitted_vs_theory": 0.144,
+  "features_with_no_modern_analogue": [
+    "novelty_drought",
+    "terr_growth",
+    "external_conflict",
+    "polity_age"
+  ],
+  "indicator_provenance": {
+    "investment": [
+      "fs.ast.prvt.gd.zs",
+      "gb.xpd.rsdv.gd.zs",
+      "gc.tax.totl.gd.zs",
+      "gc.xpn.totl.gd.zs",
+      "it.net.bbnd.p2",
+      "ms.mil.xpnd.gd.zs",
+      "se.xpd.totl.gd.zs"
+    ],
+    "benefit": [
+      "ag.prd.food.xd",
+      "ny.gdp.pcap.pp.cd",
+      "sp.dyn.le00.in",
+      "sp.urb.totl.in.zs"
+    ],
+    "conflict": [
+      "sm.pop.netm",
+      "sm.pop.refg.or",
+      "vc.ihr.psrc.p5"
+    ],
+    "state_capacity": [
+      "eg.elc.accs.zs",
+      "gc.tax.totl.gd.zs",
+      "iq.sci.ovrl",
+      "sp.reg.brth.zs"
+    ],
+    "infrastructure": [
+      "eg.elc.accs.zs",
+      "it.cel.sets.p2",
+      "it.net.bbnd.p2"
+    ],
+    "brittleness": [
+      "eg.imp.cons.zs",
+      "en.urb.lcty.ur.zs",
+      "er.h2o.fwtl.zs",
+      "fs.ast.prvt.gd.zs",
+      "ne.imp.gnfs.zs",
+      "tx.val.fuel.zs.un",
+      "tx.val.mmtl.zs.un"
+    ],
+    "adaptive_capacity": [
+      "gb.xpd.rsdv.gd.zs",
+      "iq.sci.ovrl",
+      "ne.gdi.totl.zs",
+      "ny.adj.svng.gn.zs",
+      "se.ter.enrr"
+    ],
+    "elite_overproduction": [
+      "se.ter.enrr",
+      "si.dst.10th.10",
+      "sl.uem.1524.ma.zs",
+      "sl.uem.totl.zs"
+    ],
+    "fiscal_strain": [
+      "dt.dod.dect.gn.zs",
+      "dt.tds.dect.ex.zs",
+      "fp.cpi.totl.zg",
+      "gc.dod.totl.gd.zs"
+    ],
+    "immiseration": [
+      "sh.sta.stnt.zs",
+      "si.pov.dday",
+      "si.pov.gini",
+      "sp.dyn.le00.in"
+    ]
+  },
+  "transfer_caveat": "Scores are standardised positions within the modern cross-section, mapped through coefficients fitted on pre-modern societies. They measure structural resemblance to historical pre-collapse configurations. They are not probabilities and not forecasts."
+}
