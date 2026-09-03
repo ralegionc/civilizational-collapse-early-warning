@@ -256,5 +256,20 @@ on elite overproduction; Karl Butzer, "Collapse, environment, and society", *PNA
 109(10), 2012; Guy Middleton, *Understanding Collapse* (2017) on why most collapse
 narratives overstate their case.
 
+## License
+
+The code in this repository is MIT. See [LICENSE](LICENSE).
+
+The bundled data is not, and this distinction matters. Seshat Equinox2020 and
+CrisisDB are released under **CC BY-NC-SA**, which is non-commercial and
+share-alike. Files under `data/raw/seshat/` carry that licence, not MIT, and
+redistributing or building on them commercially is not permitted by it. World
+Bank WDI and V-Dem have their own terms.
+
+If you only want the method, take the code. If you want the data, go to the
+upstream sources and accept their terms directly.
+
+---
+
 **Start with [`FINDINGS.md`](FINDINGS.md)** for the full methods and results
 write-up, or open `outputs/collapse_fragility_ranking.xlsx` for the ranking.
